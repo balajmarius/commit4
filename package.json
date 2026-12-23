@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@pixi/react": "^8.0.5",
-    "es-toolkit": "^1.52.0",
+    "es-toolkit": "^1.54.0",
     "howler": "^2.2.4",
     "i18next": "^26.4.2",
     "pixi.js": "^8.20.1",
